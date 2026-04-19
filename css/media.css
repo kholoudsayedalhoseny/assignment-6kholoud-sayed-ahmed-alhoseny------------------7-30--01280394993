@@ -1,0 +1,78 @@
+/* LARGE (<=1200px) */
+@media (max-width: 1200px) {
+  h1 {
+    font-size: 48px;
+  }
+}
+
+/*  TABLET (<=992px) */
+@media (max-width: 992px) {
+  h1 {
+    font-size: 40px;
+    text-align: center;
+  }
+
+  .hero .row {
+    text-align: center;
+  }
+
+  .navbar-nav {
+    margin-top: 10px;
+  }
+
+  .game-card {
+    height: 220px;
+  }
+
+  .form-footer {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
+
+/* SMALL TABLET (<=768px)  */
+@media (max-width: 768px) {
+  h2 {
+    font-size: 32px;
+  }
+
+  .community-box {
+    text-align: center;
+  }
+
+  .social-icons {
+    display: flex;
+    justify-content: center;
+  }
+}
+
+/* MOBILE (<=576px) */
+@media (max-width: 576px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+
+  .btn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .carousel-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-box .icon {
+    margin-bottom: 10px;
+  }
+}
